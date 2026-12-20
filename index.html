@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1e3a8a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fundgeld">
 <title>Fundgeld Übersicht</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAVsklEQVR4nO2bebSV1X33P7/9TGe8545wL8isICCKIINvEDVVI5oa0aBmsKZNFeOUN7GxsW1a01ibmBiifdMkvq1J2r6+dWicIhqnaDAxKgjIBZm5wh3gzvee+Rn27h/nXoYVswC5tmSlv7Wedc4659n72d/v89u/ae8tvLfI0KUBquunn2VsdTHIWcBMQdIGM3zf8SBGEAwmC2wEs0pC/XR/9zurhv5XgBm6DpH3AqAYAl41evqVIupGQT6EiDKRj44CMPqDAnJsIgplOYjlgjHaYH5pjP7u4L53Hhq6Yz+2/U0O7WGZBY9E8bppY1xb/bMo50KMJvJziOVot6op62bG5WK1J2VR1m+w+d8qOpJS77a0P7An5Q92pE0UKMtNgSiMDp71Q/3ZYs+W9mGMw80OIqDyR1XjzHlieEIsu0mXc4jtBunJ5+6pnnJ+jxVrUmGxkAzy/VWY40b9KyIYJ1k9aMcT+ajUoft3PF+X3fnzcSb0HeWlMFHYYYSPDe7d+ObBJAyDUICuGj1jvoJnUXZNVBog1nByT9NZt201UTKd27NhYljoTaGj3z6I40GUhZ2ozaXGzWoRK5/tWHX31FLX5jorlgEd9mm4cHDfpjcYwixDX2homDHKt1gvYo+KyoNUT1uyq3728q6BrW/MCLKdKZSNKGUQAXN8af9+GRqb0VrQIU56VC4zdf6m7nU/aOjf8swky6vCmLDTjTitq2tTJ1TAC6B9ZX4syhkVlQaonrakpe7Uz/X1rPvZ/CDfkxLHM6IUgGDMsIc4/q6hsYlSiOOZIN+T6ln3s/l1p36ur3rakpaoNIAoZ5SvzI+pGENRQJRpmLFMlHNBVM4Ta5jWVz/7+n29bz8zBwyiLDPU8e+WGCOiLAOG3refmVM/+/p9sYZpfVE5jyjngkzDjGVAVNEA4VaMNsp2g6ZFt23p3/L6LGP0ED/v39gpJViWwrYUSskh18G/ywdHryAKYzT9W16f1bToti3KdgOMNgi3AmKn6qcvEqXmRuWcZE5e0mZ0Mh3muhLiuO/rzYsIlhLCSFMoBvh+hDYG17EOHhZBEGEMuK5FzLVxHAtjDFqPvH0RyzZhrith9Kx0evLZbQObn5loeam5qfrpi2xlySWI2GI7umrKBV253RtmYlkcLXgRsJSi5If05ctUV8U5eUoDc04Zw4QTqpk1rRHHUWhtUErYsqObd9v6WbuxnW27eujszuF5NsmEi9EGPZKG1hjBssjt3jCpasoFGwe3vzAeEVtZcoktcKYJA9yqpqzjNVq54taEVFT/iMVSQhBqegfyTDqhlus+MY+lH5nB1Mn1xFz7PdssnjcRgEgbWvcO8PRLW3h0ZTNvNbcT92wScZcwGrmIU0QRFfsSjjfLcquassFgZ0aUOtM2ok41uoSbGZcLi8Wk0RFiO0es/ralGMiWqK1JcMsfn8nVl51OY30KgGI5ZDBfRgRcx0YpNeRBDb4foo3BsoRxTRlu+PQCPvPxuTz+3Ea++y+/ZtPWTmoycbQxI+N1RYyJQgmLxaSbGZcr97dmxEqcagukjdHEak/KBoX+KuCI/bxtKXoHCiw6YyIr/vpiTpxQS6gNg/kytqVIxBziXkUDBrJFSmUfkYoRrK9J7++nHESU/RDPtfnkJadx8YdP5o4VL/LjR9+iKu0hIphjZWGofVDoT8dqTxrMtvwSgbRNxR8qlG2OJry1LUVXb55rPzGPb3z5I1iWIlvwsSyhKukB8Ks33+HlVetYt2E723a0kcsVESXYlmLKpLHMnD6RRQtP4dzFs6lKepSDiGyhTDzmsOIrF3HajCb+7M6VJBPuyJAAYBCUPdyRttnv5o6882Hw131yHt/6iyX4QUSp7JOIOVhKeOSJX3D/D3/KmvXbyOdLxnYs47mOWEpkGMOeti79/M9X83/uf0xNnzaBKy49m5uXLyWd8MgXfcJQ8ZnLT8e2hM9/9WlSCXcEg9D9nch7W6jDgO8dKHDtJyrgS35EGEWkEi7t+3r533/+XVY+/zoiYtKpuCQ8T4wxoisPHbZqyrMdJQqMwPadbforf/cj9R9PrmLF12/gzDOmky/65IsBn750Ngb44t+uJJVwMUfxoo4Iz9HcbClhIFdi0RkT+cbtF+IHQ+DjLmvWb+dTf3onre3dpqY6JTo0EkUaqpLbnZqGHeLaZbHtAGPERNoyUeiG/X0nRH29J8dd10kmYryzdbe5+OO3y4qv38g1V51PoRSQLwZcfelstu/q4TsP/Ir6msSIeocjJkAEglBTm4lz7x0fRQGlcBj8Nj5+9R109wwS8zwZHCyRbBq9Pjlx8vqga9/4oKfrJFMuNJgwTIoASgXiet1WKrPHnTX74aivZ4y/Z/c5qURMwigyN37xXgG45qrzyZd8Sn7IX950Dm+sb2XNhjaSCXfEAqYjdviWqri75Z9awORxNeRLATHXpn1fL5/607vo6hmkqanO/963bt70rXu+8DKpdEehef3H/D17zjG5wclKB2klRkWRqMA3Xpgrjo26Ohb6G9deYaLIiU2f+ZNI7D5LlKTScXPjF7/DS6vWk4y5BKHGdSz+4qZzRsYQHi0BIlDyQyaNq+Hqy2YThBp7KJb/wu3/SGt7l/E813zty1fvXHbZOa3XXnF2edmccXMH+7MZx1OREUxv1iFfskjEIuqqAhJxbXJlW/flbMff07bIb9n5v1JzFzyiXbdLocSLueamP7uX7t4scc+hUAr40NzxnLfoRLL5MpYamQTiiAiwlCKXL3P5klMYVZukWA6IezaPPvUqTz/7GjWZNGEYykCoOqmYWGtvz6B2HWVKZVFai1z30VYe+9paXr7nDVZ9+3Ve+tYb8vBfr1NXn9eO7ZlIF4pNhbff/FjixKkva22CeMwzO1s6+OZ9D2FbQqQ1SoTPLJs7ovnCEdmAMNJk0jGWXjgTbQy2rYi05v4HnkKU0jrSKtk4uvmO+58ubFq7aVZ7Z6/93IurRztujOpUmQe+1MxZ87rBV6AssA2jxGfy5CIXnr2PT95+uvXErxujalUcXe5om+FNmvySv2vHR6qqkvrBR15UNy1fypjRtZT9kEVnTOCUqaPZuqubuGdzrFwcVgOUQKkcMnl8LVMn1VEOIhKew+trtrJ67RZSqbhEWhOfMGWd7mhd/E//+uzY515cPTqVcjHG8MCtGzlrfjf5Pg+MIt/is+FZQ/PPoH9zBAbiXoTRxsJCRz29M+1UugfX7XNtW3V395vHnlyFpYRyEJKMO8ydNZZSOUSpo8tZ3h8BSlH2Q+bOGovnWARBCMDLr64lXygZS5SodNVOv6tjAkGUyGSSUSrlmba9Hled28FZC7rI93gk4hEv/dTjvM+fzrl/v5hz7zyLi2+bzUsPxsDXFaYrb9OU3t05364ftdFog2Vb5qVfrB3KIivDXThnXCUyPGb4RzgFjDFMPKEGqOT7AOs37MBxbGO0EaembmfY0zV1yFUqz47kwgVdXHtRG1HZwnENhT7Do2+dQOzEJB/ycmDB7q5qPvXDhdQkQ5KxEK1FoSDKZSe4TWObSx0Gz3Nl2/ZW+gbzpFMJAMaPqcZ1rBFJmQ9LQKWYYTPjpFEAOI5N/2CBrdtbcV1HNAbx3KIul+qUZejP2nLtlW383W3NBG0euqwQMSTrFP/4ze2gtlQKUXGfe/5+Mn+58xRM6GPL/hjPoI1josjGsnMuJrWvq48dO9uZd/pUgjBi4rga6msT9A+WcGx1TOHxEQdCjlNRPyVC2Q/I5YqoijoYUSoyUZg0IsRimolRF+sfd5h2hqAwWDZsflNoa7GxHAcM2Mrm/70ylkQsRGHQB/Iwg0FMFDni2Dl0mCr7vsnmCiJDs8SxFWqE6mhHTIA+KPocTml/4x4Dnq35ymMz+ZNsK3cuaMEPFY4d8vL2MTz5ywbS8QhlwfpdafYVk3iORr936eFAxiJyiMHTI7gyd8QEWNaBQYpUippmaJBGa4Uo35bI7c06fP7KDu66bQflVgdLGcKixfWf2Mv113ZUnthpWHDDAvaWBCWVt3+QGkulyK20ibRXiZwVlnWAgJEspB6BGxSCMGLLji4A/CCkvibFlMlj8f3AKERMGHrKi/VoDZ5nzFTVyYaHDKWsQRSIBdleePVBm3eeiPje/61j+74UqVhIvmThB+pgQIKgleuUCf2aIIyor83IiZPHEkQGx1Lsbuunt7+IfYzz/4gIgIoX2N3WD4DWGhHhlOkTCYIQESEc6G9SqVS71oLnROZvHp/B4jvP4blVGexEhO8L8SrDQxsnMfv28/jS47MphRZtXR4Lpw8w58QBimWFKAwGo2KJfbpQTAuC7wd60oRGGuqq8Iee17ZvkEIxGJFw+LAEaGNwXZu3mtsJI71fFRedeSq2pZQRiPp6p7uNY7ai0BgksB3Cqjg/WDkOv1NjxwQdCt+8dSffvm0nFy/q5WNndrLihs385K41TGksUA4USozBIO4J494MujunKyWU/UDOnD8Tx7YIw8q65Or1rWhjhubKsclhbYAxhphns3VXN+2dWcaOrqIcRJz9oVOZcfJEtu1s03HXdcL+3jHO6MY3gva9Cw0SVTm+9Xr7KO767gncceu7mESc0IcbL9/FjZe2AFJ5ekwThCCCRqNUMtGhXLekC/mxWmHSqbh8fOk5aMBxLMJIs2ZDG84IxQGH1QBjwLUt9nXnWfnzLVhKKJUDUgmPKy//MMViWSlbGX/P7sV2dW27ise60MaKtIpS8Yh7X5vBrV+dROtqH6dchtKQLwsNYVfEjucNu1pc7bpGGSSMTZryanHr5gssS5lcrsiHz57DKSePp1gKiLs26zbtZU1zO8n4yNQEjsgL6CEtePipDVxz+RxirkM5iLjhs3/Io4+/zKYt75JKxCnt2PYHyTnzHyqsX3OJLpQajYWOxbXc3zxDnt/axOKJe5nalCMVC8kWHTa2ps2qPY2mK0ypuKuD2Ox5D5Z2bFtIEFZHyuh4zFV3fPkaQCqrWSI8+MQ6SuWARMwmHIGV+iMjQBtSCZc1ze08+cI7XHnxLLL5Mumkx4qv38RFl/+5hFFkLG0y+XWrL/WmTH0l3NdxUtjdPdtoqPIC2ky1+dG2WiObNYAYEJSSmB2Jl4m/60yY/EZ5x/Z5ur9/mu3Zeu/eHvUP37yF6VPHkSv6JOIOW1t6eHRlM+lUjCj6L64IaW2Ixx3ue+BXZPM+nmuTL/osnDuN73zjJvL5omgxRoJgVGlT81KVqe6Inzbn36zq6s2R2EWXUDK2r6pioUrHQ8kkorCmxt1dNW3qY96kKb8ubd/yYT3QN8P2LN3Z2atuXr6U6//koxTLAaIqkd+3/+mX5Ao+tjUyiRAcTSRoDMmYw8ZtnfzNihf49l9dRBhp8kWfP7ryPDCGG754r3gxx8Rjnh3s3L4k8Nweu75hkzd23AYd+J6JtF2pA4tRnlvU+UKm2LbnDJPPj7MsRaTQe/f2qpuuW8qKuz5HyQ8JNaTjNitffIeHHl9LTV2aaCR0/2gJgEphpDYT54ePvMVpM5q45rLTyRcDCqWAP7rqfMaOaeDmL90nO1s6qKpKajeK6nRHx1nFjnaw7Jw4dg4DRmuXwK8VU6k2hQozkM0Tj3nqvrtv4obPXnIAvKdo7ou412+kZtoEwpZWJBmHEaoMH3VFQRtDJu1x69dW8m+PryMZdzAG8qWAP1g8m1dWruCW5UvxXEf19A2agVxeB0EIYZCiVG6kXGqUwK8Nw4hcsaS7+wZMFGq56PwF8srKFQfAR4aUKzQPGm5cF9KdyNB4/RW4E8ei80Wwjr0YAkepAVBxiyJCMuHy+a8+jTFw9dLZlPzKslZtbYa7//Y6br7+Mn7y1Kvy81+sla3b99DZ1U/ZL5nh2L6+LiMTJzSqhfOms+zSszlt5mQAcgUfsRSpuEPzoObGtQE5LcS1T+S51C+/gu4fPEy5pQ01ApogmcZTtPZz0nDGZ9+x4zOri3s3N4llGw6zM0SJoI2hUAz43Kfn81e3nItrWxRKAZE2JBPufvXq6c+xY1c72Wxx/+6QkyaPZdSoGoZzrHypsnEjlXAB+OkLm/iHoInuRIZ46BOJgDaIa6NL5fdDgjFRKPHGkzvC4sb+rtX/PF25KXPUGjAs2lQ2jKUSLvf98DVWb2jjtuWLOWfhJODAiq9SQjqVYP7pUw9pH2pDqRwQRZUSezLmALBpexf3/eg1Hn58LdXTJtB4/TIizwM/BEswfoiKeSOmCcc0kYypEFFXk2D1220su+H/c9XND/HMK1sJQk1V0iMVd3FtRRBp/DDaf9lKSMYcqpIenmfz+vpWvvC1lSy55kc8/NTbVNelCFta6fz+w5hSGXFtiMxvkOAdo0143xpwsISRJjmkui+8up3nV21j5tTRnH7KGBbOHsf4sRkmT6jDsdSQ5gi72/pp2zfI6vWtrGlu563mdkrlkHTSozoTJwo1koxTbmmj+wcPU7/8ClTMw4ywJowIAcD+uLwqVdkbsHVXN29v3su//MdaXMeivjaJpSpr/CJCb3+BQilARwbHtUjGXeIxhyjSRMMgIo36gEkYGV9ykETaEGlD3HOorU5Qk4mTiDkMDBbp6S/QO1D5tC1FdTpGbU2isuxtzAHgh3Z4CAl6hKfDiBMwLHoIUBTp/atJjm3hDH0ahsiK9OGzug+QhOGDBHzQZx+MqdQWhj+PWt4PCb+1YnSgAq0Y1gIdVg5dHM9yNCRMOgFTDviN6qlg0OH+XfLKQBZRlHq3pZ1EdbZy03G8NfhwJJQDVDJBzZVLEMc+sKloCJOTqM6WerelKwVIskqMflspF39gT8qOx/Oijn6X6H+5/DYSQg1KoUs+ViaNSsQriwjC8OZp7Hg87w/sSSnlIka/rQy8JraDP9iRDsp7IyteUzDH65mgg+W9SEjEALCqPPyWNqLBHJVtv2CMxorXFILy3sgf7EiL7WDgNaUj8yTGhCYM1OCO5xpS42ftIopA5Pi2B3AoCfc/QtC2DxMFFNduo+/fVw7ZOlPBEkWkxs/aNbjjuQYTBgpjQh2ZJwWQzKgZr4lS843R4YSL71uTbdl5aljoSYiyDjOC40SUwpR9xLFRyRjRQB5EENsaOkESYSfqCumJk99+9+lb5ooo22j9xkDnpjMrbtBwD6JEh77T8erd06qnLdggooaPxx3/mqA14laSqWiwgDj2MHiDMYgoqqct2NDx6t3TdOg7iBIM9zDkBq2Brk2PGB08Z3lJSl1barrXfX907alL3qpUYyP5nZgOQ9Z++K0DxuhIAGpPXfJW97rvjy51bamxvCRGB88NdG16BLBsKm9YuVqu8SVYb8Uyo/q3PDMRMPWzl7/xO3xoSg4cmvpeQ/+WZyZasQxGB52ulmsYCgL/59jcgZa/3wcnh+T3+ujsfvl9Pjx9yO+/F8fn/xPsvsT1NnAe+AAAAABJRU5ErkJggg==">
 <style>
   * {
     box-sizing: border-box;
@@ -25,7 +30,7 @@
     max-width: 430px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 14px;
     padding-bottom: 40px;
   }
 
@@ -37,11 +42,27 @@
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
   }
 
+  .card.overview-card {
+    padding: 18px 14px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  }
+
   .top-row {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: flex-end;
     gap: 8px;
+  }
+
+  .top-col-left {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .top-col-right {
+    text-align: right;
+    flex-shrink: 0;
   }
 
   .muted-sm {
@@ -49,41 +70,42 @@
     color: #475569;
   }
 
+  .overview-card .muted-sm {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
   .badge-pill {
     display: inline-block;
     background: #e2e8f0;
     color: #0f172a;
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 700;
     padding: 2px 8px;
     border-radius: 999px;
-    margin-left: 4px;
+    margin-left: 3px;
+    vertical-align: middle;
   }
 
-  .total-big {
-    font-size: 28px;
-    font-weight: 800;
-    color: #0f172a;
-    margin-top: 4px;
-  }
-
-  .year-rank {
-    text-align: right;
-  }
-
+  .total-big,
   .year-rank-val {
-    font-size: 17px;
+    font-size: clamp(22px, 6.4vw, 27px);
     font-weight: 800;
     color: #0f172a;
-    margin-top: 2px;
+    margin-top: 6px;
+    line-height: 1.15;
+    white-space: nowrap;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
   }
 
   .record-banner {
     background: #eff6ff;
     border: 1px solid #93c5fd;
-    border-radius: 14px;
-    padding: 12px;
-    margin-top: 12px;
+    border-radius: 16px;
+    padding: 14px 12px;
+    margin-top: 14px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -94,15 +116,16 @@
     display: flex;
     align-items: center;
     gap: 10px;
+    min-width: 0;
   }
 
   .trophy-box {
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
     background: #dbeafe;
     color: #1d4ed8;
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
     display: flex;
     align-items: center;
@@ -111,16 +134,19 @@
   }
 
   .record-label {
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 800;
     color: #1d4ed8;
     letter-spacing: 0.03em;
   }
 
   .record-sub {
-    font-size: 12px;
-    color: #1e293b;
-    margin-top: 2px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 4px;
+    line-height: 1.3;
+    word-break: break-word;
   }
 
   .record-banner-right {
@@ -133,31 +159,38 @@
     background: #ffffff;
     border: 1px solid #cbd5e1;
     border-radius: 999px;
-    padding: 2px 8px;
-    font-size: 11px;
+    padding: 2px 9px;
+    font-size: 12px;
     font-weight: 700;
     color: #0f172a;
   }
 
   .record-amount {
-    font-size: 18px;
+    font-size: clamp(18px, 5.2vw, 22px);
     font-weight: 800;
     color: #2563eb;
-    margin-top: 3px;
+    margin-top: 4px;
+    white-space: nowrap;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
   }
 
   .two-cols {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
-    margin-top: 10px;
+    margin-top: 12px;
   }
 
   .sub-tile {
     background: #f8fafc;
     border: 1px solid #cbd5e1;
-    border-radius: 12px;
-    padding: 10px 12px;
+    border-radius: 14px;
+    padding: 12px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
 
   .sub-tile.blue {
@@ -166,9 +199,10 @@
   }
 
   .sub-tile-title {
-    font-size: 11.5px;
+    font-size: 12.5px;
     font-weight: 700;
     color: #475569;
+    line-height: 1.25;
   }
 
   .sub-tile.blue .sub-tile-title {
@@ -176,10 +210,33 @@
   }
 
   .sub-tile-val {
-    font-size: 14px;
+    font-size: clamp(15px, 4.3vw, 17px);
     font-weight: 800;
     color: #0f172a;
+    margin-top: 5px;
+    line-height: 1.25;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sub-tile.blue .sub-tile-val {
+    color: #1e3a8a;
+  }
+
+  .sub-tile-meta {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #334155;
     margin-top: 4px;
+    line-height: 1.25;
+    min-height: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sub-tile.blue .sub-tile-meta {
+    color: #1d4ed8;
   }
 
   .controls-grid {
@@ -190,16 +247,29 @@
 
   .control-row {
     display: flex;
-    gap: 8px;
+    gap: 6px;
     align-items: center;
+    width: 100%;
   }
 
-  select, input, button, textarea {
+  select, input, button {
     font-size: 16px;
   }
 
   select {
     flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0f172a;
+    font-weight: 700;
+    text-overflow: ellipsis;
+  }
+
+  .btn {
     height: 44px;
     padding: 0 10px;
     border: 1px solid #94a3b8;
@@ -207,24 +277,36 @@
     background: #ffffff;
     color: #0f172a;
     font-weight: 700;
-  }
-
-  .btn {
-    height: 44px;
-    padding: 0 12px;
-    border: 1px solid #94a3b8;
-    border-radius: 10px;
-    background: #ffffff;
-    color: #0f172a;
-    font-weight: 700;
     cursor: pointer;
     white-space: nowrap;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
   }
 
   .btn-blue {
     background: #2563eb;
     border-color: #2563eb;
     color: #ffffff;
+  }
+
+  .btn-red {
+    background: #fef2f2;
+    border-color: #fca5a5;
+    color: #b91c1c;
+  }
+
+  .btn-red:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .csv-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
   }
 
   .section-head {
@@ -241,6 +323,14 @@
     color: #0f172a;
   }
 
+  .field-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    gap: 6px;
+  }
+
   .field-label {
     display: block;
     font-size: 12px;
@@ -249,20 +339,37 @@
     margin-bottom: 5px;
   }
 
+  .field-header .field-label {
+    margin-bottom: 0;
+  }
+
   .input-box {
     width: 100%;
     height: 44px;
-    padding: 0 12px;
+    padding: 0 10px;
     border: 1px solid #94a3b8;
     border-radius: 10px;
     background: #f8fafc;
     color: #0f172a;
     font-weight: 700;
+    font-variant-numeric: tabular-nums;
   }
 
   .input-box:focus {
     outline: 2px solid #2563eb;
     background: #ffffff;
+  }
+
+  .input-box.filled {
+    background: #f0fdf4;
+    border-color: #4ade80;
+  }
+
+  .input-box[readonly] {
+    background: #e2e8f0;
+    border-color: #cbd5e1;
+    color: #334155;
+    cursor: not-allowed;
   }
 
   .months-grid {
@@ -276,6 +383,7 @@
     border: 1px solid #cbd5e1;
     border-radius: 10px;
     padding: 8px;
+    min-width: 0;
   }
 
   .month-item.filled {
@@ -283,12 +391,39 @@
     border-color: #4ade80;
   }
 
-  .month-item label {
-    display: block;
+  .month-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+    gap: 4px;
+  }
+
+  .month-header label {
     font-size: 12px;
     font-weight: 700;
     color: #334155;
-    margin-bottom: 4px;
+    margin: 0;
+  }
+
+  .lock-btn {
+    height: 24px;
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #334155;
+    cursor: pointer;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .lock-btn.locked {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #166534;
   }
 
   .month-item input {
@@ -300,11 +435,19 @@
     background: #ffffff;
     font-weight: 700;
     color: #0f172a;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .month-item input[readonly] {
+    background: #e2e8f0;
+    border-color: #cbd5e1;
+    color: #334155;
+    cursor: not-allowed;
   }
 
   .record-inputs {
     display: grid;
-    grid-template-columns: 115px 1fr;
+    grid-template-columns: 120px 1fr;
     gap: 8px;
   }
 
@@ -318,6 +461,12 @@
     font-size: 13px;
     font-weight: 700;
     margin-bottom: 4px;
+    gap: 8px;
+  }
+
+  .bar-top span:last-child {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
   }
 
   .bar-bg {
@@ -334,18 +483,6 @@
     border-radius: 999px;
   }
 
-  .csv-area {
-    width: 100%;
-    height: 110px;
-    margin-top: 8px;
-    padding: 8px;
-    border: 1px solid #94a3b8;
-    border-radius: 10px;
-    font-family: monospace;
-    font-size: 12px;
-    background: #f8fafc;
-  }
-
   .hidden {
     display: none;
   }
@@ -355,17 +492,17 @@
 
 <div class="app">
 
-  <div class="card">
+  <div class="card overview-card">
     <div class="top-row">
-      <div>
+      <div class="top-col-left">
         <div class="muted-sm">
-          Mehrjahres-Gesamtstatistik (<span id="spanYears">2023–2026</span>)
-          <span class="badge-pill" id="activeYearsCount">4 aktive Jahre</span>
+          Gesamt (<span id="spanYears">2023–2026</span>)
+          <span class="badge-pill" id="activeYearsCount">4 Jahre</span>
         </div>
         <div class="total-big" id="grandTotal">0,00 €</div>
       </div>
-      <div class="year-rank">
-        <div class="muted-sm" id="rankLabel">Jahressumme 2023 · Rang 1/4</div>
+      <div class="top-col-right">
+        <div class="muted-sm" id="rankLabel">Jahr 2023 · Rang 1/4</div>
         <div class="year-rank-val" id="selectedYearSum">0,00 €</div>
       </div>
     </div>
@@ -388,47 +525,12 @@
       <div class="sub-tile">
         <div class="sub-tile-title" id="yearBestTitle">Größter Fund 2023</div>
         <div class="sub-tile-val" id="yearBestVal">0,00 €</div>
+        <div class="sub-tile-meta" id="yearBestLoc">–</div>
       </div>
       <div class="sub-tile blue">
         <div class="sub-tile-title">🏅 Bestes Gesamtjahr</div>
-        <div class="sub-tile-val" id="bestYearVal">– (0,00 €)</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="card controls-grid">
-    <div>
-      <label class="field-label" for="yearSelect">Jahr auswählen</label>
-      <div class="control-row">
-        <select id="yearSelect">
-          <option value="2023">2023 (Jahr) – 0,00 €</option>
-          <option value="2024">2024 (Jahr) – 0,00 €</option>
-          <option value="2025">2025 (Jahr) – 0,00 €</option>
-          <option value="2026">2026 (Monate) – 0,00 €</option>
-        </select>
-        <button type="button" class="btn" id="btnAddYear">+ Jahr 2027</button>
-      </div>
-    </div>
-
-    <div class="control-row" style="justify-content: space-between;">
-      <div style="flex:1;">
-        <label class="field-label" for="modeSelect" id="modeLabel">Eingabeart für 2023</label>
-        <select id="modeSelect" style="width:100%;">
-          <option value="yearly">Jahreseingabe</option>
-          <option value="monthly">Monatseingabe</option>
-        </select>
-      </div>
-      <div style="align-self: flex-end;">
-        <button type="button" class="btn" id="btnToggleCsv">CSV Export / Import</button>
-      </div>
-    </div>
-
-    <div id="csvBox" class="hidden" style="border-top:1px solid #cbd5e1; padding-top:10px;">
-      <div class="muted-sm">CSV-Text kopieren zum Sichern oder einfügen und auf „Importieren“ tippen:</div>
-      <textarea id="csvText" class="csv-area"></textarea>
-      <div class="control-row" style="margin-top:8px;">
-        <button type="button" class="btn" id="btnCopyCsv" style="flex:1;">Kopieren</button>
-        <button type="button" class="btn btn-blue" id="btnImportCsv" style="flex:1;">Importieren</button>
+        <div class="sub-tile-val" id="bestYearVal">0,00 €</div>
+        <div class="sub-tile-meta" id="bestYearMeta">Jahr –</div>
       </div>
     </div>
   </div>
@@ -436,28 +538,30 @@
   <div class="card">
     <div class="section-head">
       <h3 id="entryTitle">Jahreseingabe für 2023</h3>
-      <span class="muted-sm" id="entryHint">Gesamtbetrag für das Jahr erfassen</span>
     </div>
 
     <div id="yearlyBlock">
-      <label class="field-label" for="yearlyAmountInput" id="yearlyAmountLabel">Jahresbetrag 2023 (€)</label>
+      <div class="field-header">
+        <label class="field-label" for="yearlyAmountInput" id="yearlyAmountLabel">Jahresbetrag 2023 (€)</label>
+        <button type="button" class="lock-btn hidden" id="yearlyLock">🔒</button>
+      </div>
       <input type="text" id="yearlyAmountInput" class="input-box" inputmode="decimal" placeholder="0,00">
     </div>
 
     <div id="monthlyBlock" class="hidden">
       <div class="months-grid">
-        <div class="month-item" id="mbox_0"><label for="minp_0">Januar</label><input type="text" id="minp_0" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_1"><label for="minp_1">Februar</label><input type="text" id="minp_1" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_2"><label for="minp_2">März</label><input type="text" id="minp_2" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_3"><label for="minp_3">April</label><input type="text" id="minp_3" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_4"><label for="minp_4">Mai</label><input type="text" id="minp_4" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_5"><label for="minp_5">Juni</label><input type="text" id="minp_5" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_6"><label for="minp_6">Juli</label><input type="text" id="minp_6" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_7"><label for="minp_7">August</label><input type="text" id="minp_7" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_8"><label for="minp_8">September</label><input type="text" id="minp_8" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_9"><label for="minp_9">Oktober</label><input type="text" id="minp_9" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_10"><label for="minp_10">November</label><input type="text" id="minp_10" inputmode="decimal" placeholder="0,00"></div>
-        <div class="month-item" id="mbox_11"><label for="minp_11">Dezember</label><input type="text" id="minp_11" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_0"><div class="month-header"><label for="minp_0">Januar</label><button type="button" class="lock-btn hidden" id="mlock_0">🔒</button></div><input type="text" id="minp_0" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_1"><div class="month-header"><label for="minp_1">Februar</label><button type="button" class="lock-btn hidden" id="mlock_1">🔒</button></div><input type="text" id="minp_1" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_2"><div class="month-header"><label for="minp_2">März</label><button type="button" class="lock-btn hidden" id="mlock_2">🔒</button></div><input type="text" id="minp_2" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_3"><div class="month-header"><label for="minp_3">April</label><button type="button" class="lock-btn hidden" id="mlock_3">🔒</button></div><input type="text" id="minp_3" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_4"><div class="month-header"><label for="minp_4">Mai</label><button type="button" class="lock-btn hidden" id="mlock_4">🔒</button></div><input type="text" id="minp_4" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_5"><div class="month-header"><label for="minp_5">Juni</label><button type="button" class="lock-btn hidden" id="mlock_5">🔒</button></div><input type="text" id="minp_5" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_6"><div class="month-header"><label for="minp_6">Juli</label><button type="button" class="lock-btn hidden" id="mlock_6">🔒</button></div><input type="text" id="minp_6" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_7"><div class="month-header"><label for="minp_7">August</label><button type="button" class="lock-btn hidden" id="mlock_7">🔒</button></div><input type="text" id="minp_7" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_8"><div class="month-header"><label for="minp_8">September</label><button type="button" class="lock-btn hidden" id="mlock_8">🔒</button></div><input type="text" id="minp_8" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_9"><div class="month-header"><label for="minp_9">Oktober</label><button type="button" class="lock-btn hidden" id="mlock_9">🔒</button></div><input type="text" id="minp_9" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_10"><div class="month-header"><label for="minp_10">November</label><button type="button" class="lock-btn hidden" id="mlock_10">🔒</button></div><input type="text" id="minp_10" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_11"><div class="month-header"><label for="minp_11">Dezember</label><button type="button" class="lock-btn hidden" id="mlock_11">🔒</button></div><input type="text" id="minp_11" inputmode="decimal" placeholder="0,00"></div>
       </div>
     </div>
   </div>
@@ -465,15 +569,20 @@
   <div class="card">
     <div class="section-head">
       <h3 id="singleTitle">Größter Einzelfund 2023</h3>
-      <span class="muted-sm">Betrag und Fundort ohne Monatsauswahl</span>
     </div>
     <div class="record-inputs">
       <div>
-        <label class="field-label" for="singleAmount">Betrag (€)</label>
+        <div class="field-header">
+          <label class="field-label" for="singleAmount">Betrag (€)</label>
+          <button type="button" class="lock-btn hidden" id="singleAmountLock">🔒</button>
+        </div>
         <input type="text" id="singleAmount" class="input-box" inputmode="decimal" placeholder="0,00">
       </div>
       <div>
-        <label class="field-label" for="singleLocation">Fundort</label>
+        <div class="field-header">
+          <label class="field-label" for="singleLocation">Fundort</label>
+          <button type="button" class="lock-btn hidden" id="singleLocationLock">🔒</button>
+        </div>
         <input type="text" id="singleLocation" class="input-box" placeholder="z. B. Bahnhofsvorplatz">
       </div>
     </div>
@@ -487,6 +596,36 @@
     <div id="chartBody"></div>
   </div>
 
+  <div class="card controls-grid">
+    <div>
+      <label class="field-label" for="yearSelect">Jahr auswählen</label>
+      <div class="control-row">
+        <select id="yearSelect">
+          <option value="2023">2023 (Jahr) – 0,00 €</option>
+          <option value="2024">2024 (Jahr) – 0,00 €</option>
+          <option value="2025">2025 (Jahr) – 0,00 €</option>
+          <option value="2026">2026 (Monate) – 0,00 €</option>
+        </select>
+        <button type="button" class="btn btn-red" id="btnRemoveYear" title="Aktuelles Jahr entfernen">− 2023</button>
+        <button type="button" class="btn btn-blue" id="btnAddYear" title="Neues Jahr hinzufügen">+ 2027</button>
+      </div>
+    </div>
+
+    <div>
+      <label class="field-label" for="modeSelect" id="modeLabel">Eingabeart für 2023</label>
+      <select id="modeSelect" style="width:100%;">
+        <option value="yearly">Jahreseingabe</option>
+        <option value="monthly">Monatseingabe</option>
+      </select>
+    </div>
+
+    <div class="csv-actions">
+      <button type="button" class="btn" id="btnExportCsv">⬇ CSV Export</button>
+      <button type="button" class="btn" id="btnImportCsv">⬆ CSV Import</button>
+      <input type="file" id="csvFileInput" accept=".csv,text/csv,text/plain" class="hidden">
+    </div>
+  </div>
+
 </div>
 
 <script>
@@ -496,16 +635,24 @@
     "September", "Oktober", "November", "Dezember"
   ];
 
-  var STORE_KEY = "fundgeld_tracker_2dec_fixed";
+  var STORE_KEY = "fundgeld_tracker_2dec_locked_v2";
+
+  function getCurrentCalendarYear() {
+    return new Date().getFullYear();
+  }
 
   function createYear(yr) {
     return {
       year: yr,
       mode: (yr >= 2023 && yr <= 2025) ? "yearly" : "monthly",
       yearly: 0,
+      yearlyLocked: false,
       months: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      locked: [false, false, false, false, false, false, false, false, false, false, false, false],
       biggest: 0,
-      location: ""
+      biggestLocked: false,
+      location: "",
+      locationLocked: false
     };
   }
 
@@ -519,12 +666,36 @@
     ]
   };
 
+  function ensureLockedFlags(y) {
+    if (!y.locked || y.locked.length !== 12) {
+      y.locked = [];
+      for (var i = 0; i < 12; i++) {
+        y.locked.push((Number(y.months[i]) || 0) > 0);
+      }
+    }
+    if (typeof y.yearlyLocked !== "boolean") {
+      y.yearlyLocked = (Number(y.yearly) || 0) > 0;
+    }
+    if (typeof y.biggestLocked !== "boolean") {
+      y.biggestLocked = (Number(y.biggest) || 0) > 0;
+    }
+    if (typeof y.locationLocked !== "boolean") {
+      y.locationLocked = String(y.location || "").trim().length > 0;
+    }
+  }
+
   function loadState() {
     try {
-      var saved = window.localStorage.getItem(STORE_KEY);
+      var saved =
+        window.localStorage.getItem(STORE_KEY) ||
+        window.localStorage.getItem("fundgeld_tracker_2dec_locked_v1") ||
+        window.localStorage.getItem("fundgeld_tracker_2dec_fixed");
       if (saved) {
         var parsed = JSON.parse(saved);
         if (parsed && parsed.years && parsed.years.length > 0) {
+          for (var i = 0; i < parsed.years.length; i++) {
+            ensureLockedFlags(parsed.years[i]);
+          }
           appState = parsed;
         }
       }
@@ -577,23 +748,72 @@
   function getSelectedYearObj() {
     for (var i = 0; i < appState.years.length; i++) {
       if (appState.years[i].year === appState.selected) {
+        ensureLockedFlags(appState.years[i]);
         return appState.years[i];
       }
     }
     appState.selected = appState.years[0].year;
+    ensureLockedFlags(appState.years[0]);
     return appState.years[0];
+  }
+
+  function updateSingleFieldLockUI(inp, btn, hasValue, isLocked) {
+    inp.className = "input-box" + (hasValue ? " filled" : "");
+    inp.readOnly = isLocked;
+    if (hasValue || isLocked) {
+      btn.className = "lock-btn" + (isLocked ? " locked" : "");
+      btn.textContent = isLocked ? "🔒" : "🔓";
+    } else {
+      btn.className = "lock-btn hidden";
+    }
+  }
+
+  function updateMonthLockUI(idx) {
+    var cur = getSelectedYearObj();
+    var val = Number(cur.months[idx]) || 0;
+    var isLocked = !!cur.locked[idx];
+    var inp = document.getElementById("minp_" + idx);
+    var box = document.getElementById("mbox_" + idx);
+    var btn = document.getElementById("mlock_" + idx);
+
+    box.className = "month-item" + (val > 0 ? " filled" : "");
+    inp.readOnly = isLocked;
+
+    if (val > 0 || isLocked) {
+      btn.className = "lock-btn" + (isLocked ? " locked" : "");
+      btn.textContent = isLocked ? "🔒" : "🔓";
+    } else {
+      btn.className = "lock-btn hidden";
+    }
   }
 
   function updateStatsAndChart() {
     appState.years.sort(function(a, b) { return a.year - b.year; });
     var cur = getSelectedYearObj();
+    var currentCalYear = getCurrentCalendarYear();
 
-    var minY = appState.years[0].year;
-    var maxY = appState.years[appState.years.length - 1].year;
-    document.getElementById("spanYears").textContent = minY + "–" + maxY;
-    document.getElementById("activeYearsCount").textContent = appState.years.length + " aktive Jahre";
+    var yearsUpToNow = [];
+    for (var f = 0; f < appState.years.length; f++) {
+      if (appState.years[f].year <= currentCalYear) {
+        yearsUpToNow.push(appState.years[f]);
+      }
+    }
+    if (yearsUpToNow.length === 0) {
+      yearsUpToNow = [appState.years[0]];
+    }
+
+    var minY = yearsUpToNow[0].year;
+    var maxY = yearsUpToNow[yearsUpToNow.length - 1].year;
+    document.getElementById("spanYears").textContent = minY === maxY ? String(minY) : (minY + "–" + maxY);
+    document.getElementById("activeYearsCount").textContent =
+      yearsUpToNow.length + (yearsUpToNow.length === 1 ? " Jahr" : " Jahre");
 
     var grand = 0;
+    for (var g = 0; g < yearsUpToNow.length; g++) {
+      grand += getYearTotal(yearsUpToNow[g]);
+    }
+    document.getElementById("grandTotal").textContent = fmtEuro(grand);
+
     var bestSingle = { amount: 0, year: null, loc: "" };
     var bestYear = { year: null, sum: 0 };
     var totalsList = [];
@@ -601,7 +821,6 @@
     for (var i = 0; i < appState.years.length; i++) {
       var y = appState.years[i];
       var s = getYearTotal(y);
-      grand += s;
       totalsList.push({ year: y.year, sum: s });
 
       if (s > bestYear.sum) {
@@ -609,11 +828,13 @@
       }
       var b = Number(y.biggest) || 0;
       if (b > bestSingle.amount) {
-        bestSingle = { amount: b, year: y.year, loc: (y.location || "").trim() };
+        bestSingle = {
+          amount: b,
+          year: y.year,
+          loc: (y.location || "").trim()
+        };
       }
     }
-
-    document.getElementById("grandTotal").textContent = fmtEuro(grand);
 
     totalsList.sort(function(a, b) { return b.sum - a.sum; });
     var rank = 1;
@@ -625,15 +846,14 @@
     }
     var curSum = getYearTotal(cur);
     document.getElementById("rankLabel").textContent =
-      "Jahressumme " + cur.year + " · Rang " + rank + "/" + appState.years.length;
+      "Jahr " + cur.year + " · Rang " + rank + "/" + appState.years.length;
     document.getElementById("selectedYearSum").textContent = fmtEuro(curSum);
 
     document.getElementById("allTimeAmount").textContent = fmtEuro(bestSingle.amount);
     if (bestSingle.amount > 0 && bestSingle.year) {
       document.getElementById("allTimeYearChip").textContent = "Jahr " + bestSingle.year;
       document.getElementById("allTimeSub").textContent =
-        "Größter Einzelfund im Jahr " + bestSingle.year +
-        (bestSingle.loc ? " · Fundort: " + bestSingle.loc : "");
+        bestSingle.loc ? bestSingle.loc : "Kein Fundort angegeben";
     } else {
       document.getElementById("allTimeYearChip").textContent = "Jahr –";
       document.getElementById("allTimeSub").textContent = "Noch kein Einzelfund eingetragen";
@@ -642,14 +862,15 @@
     document.getElementById("yearBestTitle").textContent = "Größter Fund " + cur.year;
     var curBig = Number(cur.biggest) || 0;
     var curLoc = (cur.location || "").trim();
-    document.getElementById("yearBestVal").textContent =
-      fmtEuro(curBig) + (curLoc ? " · " + curLoc : "");
+    document.getElementById("yearBestVal").textContent = fmtEuro(curBig);
+    document.getElementById("yearBestLoc").textContent = curLoc ? curLoc : "Kein Fundort";
 
     if (bestYear.sum > 0 && bestYear.year) {
-      document.getElementById("bestYearVal").textContent =
-        bestYear.year + " (" + fmtEuro(bestYear.sum) + ")";
+      document.getElementById("bestYearVal").textContent = fmtEuro(bestYear.sum);
+      document.getElementById("bestYearMeta").textContent = "Jahr " + bestYear.year;
     } else {
-      document.getElementById("bestYearVal").textContent = "– (0,00 €)";
+      document.getElementById("bestYearVal").textContent = "0,00 €";
+      document.getElementById("bestYearMeta").textContent = "Jahr –";
     }
 
     var sel = document.getElementById("yearSelect");
@@ -695,8 +916,6 @@
       row.appendChild(bg);
       chart.appendChild(row);
     }
-
-    document.getElementById("csvText").value = generateCsv();
   }
 
   function syncInputsWithSelectedYear() {
@@ -714,8 +933,14 @@
       sel.appendChild(opt);
     }
 
+    var removeBtn = document.getElementById("btnRemoveYear");
+    removeBtn.textContent = "− " + cur.year;
+    removeBtn.title = "Jahr " + cur.year + " entfernen";
+    removeBtn.disabled = appState.years.length <= 1;
+
     var nextYear = appState.years[appState.years.length - 1].year + 1;
-    document.getElementById("btnAddYear").textContent = "+ Jahr " + nextYear + "";
+    document.getElementById("btnAddYear").textContent = "+ " + nextYear;
+    document.getElementById("btnAddYear").title = "Jahr " + nextYear + " hinzufügen";
 
     document.getElementById("modeLabel").textContent = "Eingabeart für " + cur.year;
     document.getElementById("modeSelect").value = cur.mode;
@@ -725,28 +950,38 @@
 
     if (cur.mode === "yearly") {
       document.getElementById("entryTitle").textContent = "Jahreseingabe für " + cur.year;
-      document.getElementById("entryHint").textContent = "Gesamtbetrag für das Jahr erfassen";
       document.getElementById("yearlyAmountLabel").textContent = "Jahresbetrag " + cur.year + " (€)";
-      document.getElementById("yearlyAmountInput").value = fmtInput(cur.yearly);
+      var yInput = document.getElementById("yearlyAmountInput");
+      var yLockBtn = document.getElementById("yearlyLock");
+      var yVal = Number(cur.yearly) || 0;
+      yInput.value = fmtInput(yVal);
+      updateSingleFieldLockUI(yInput, yLockBtn, yVal > 0, !!cur.yearlyLocked);
       yBlock.className = "";
       mBlock.className = "hidden";
     } else {
       document.getElementById("entryTitle").textContent = "Monatseingabe für " + cur.year;
-      document.getElementById("entryHint").textContent = "Beträge pro Monat in €";
       for (var m = 0; m < 12; m++) {
         var val = Number(cur.months[m]) || 0;
         var inp = document.getElementById("minp_" + m);
-        var box = document.getElementById("mbox_" + m);
         inp.value = fmtInput(val);
-        box.className = "month-item" + (val > 0 ? " filled" : "");
+        updateMonthLockUI(m);
       }
       yBlock.className = "hidden";
       mBlock.className = "";
     }
 
     document.getElementById("singleTitle").textContent = "Größter Einzelfund " + cur.year;
-    document.getElementById("singleAmount").value = fmtInput(cur.biggest);
-    document.getElementById("singleLocation").value = cur.location || "";
+    var sAmtInput = document.getElementById("singleAmount");
+    var sAmtLockBtn = document.getElementById("singleAmountLock");
+    var bVal = Number(cur.biggest) || 0;
+    sAmtInput.value = fmtInput(bVal);
+    updateSingleFieldLockUI(sAmtInput, sAmtLockBtn, bVal > 0, !!cur.biggestLocked);
+
+    var sLocInput = document.getElementById("singleLocation");
+    var sLocLockBtn = document.getElementById("singleLocationLock");
+    var locVal = String(cur.location || "");
+    sLocInput.value = locVal;
+    updateSingleFieldLockUI(sLocInput, sLocLockBtn, locVal.trim().length > 0, !!cur.locationLocked);
 
     updateStatsAndChart();
   }
@@ -773,8 +1008,23 @@
     return lines.join("\n");
   }
 
+  function downloadCsvFile() {
+    var csvContent = "\uFEFF" + generateCsv();
+    var blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    var today = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = "fundgeld-uebersicht-" + today + ".csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+  }
+
   function applyCsvImport(raw) {
-    var lines = String(raw || "").split(/\r?\n/);
+    var cleanRaw = String(raw || "").replace(/^\uFEFF/, "");
+    var lines = cleanRaw.split(/\r?\n/);
     var imported = [];
     for (var i = 1; i < lines.length; i++) {
       var line = lines[i].trim();
@@ -787,8 +1037,11 @@
       var mode = cols[1] === "monthly" ? "monthly" : "yearly";
       var yearly = parseEuro(cols[2]);
       var months = [];
+      var locked = [];
       for (var m = 0; m < 12; m++) {
-        months.push(parseEuro(cols[3 + m]));
+        var mv = parseEuro(cols[3 + m]);
+        months.push(mv);
+        locked.push(mv > 0);
       }
       var biggest = parseEuro(cols[15]);
       var location = (cols[16] || "").replace(/^"|"$/g, "");
@@ -797,9 +1050,13 @@
         year: yr,
         mode: mode,
         yearly: yearly,
+        yearlyLocked: yearly > 0,
         months: months,
+        locked: locked,
         biggest: biggest,
-        location: location
+        biggestLocked: biggest > 0,
+        location: location,
+        locationLocked: location.trim().length > 0
       });
     }
     if (imported.length > 0) {
@@ -814,69 +1071,148 @@
   }
 
   var yInp = document.getElementById("yearlyAmountInput");
+  var yLock = document.getElementById("yearlyLock");
   yInp.addEventListener("input", function() {
     var cur = getSelectedYearObj();
+    if (cur.yearlyLocked) return;
     cur.yearly = parseEuro(this.value);
     saveState();
     updateStatsAndChart();
   });
   yInp.addEventListener("blur", function() {
     var cur = getSelectedYearObj();
-    cur.yearly = parseEuro(this.value);
-    this.value = fmtInput(cur.yearly);
+    if (cur.yearlyLocked) return;
+    var v = parseEuro(this.value);
+    cur.yearly = v;
+    this.value = fmtInput(v);
+    cur.yearlyLocked = v > 0;
+    updateSingleFieldLockUI(yInp, yLock, v > 0, cur.yearlyLocked);
     saveState();
     updateStatsAndChart();
+  });
+  yLock.addEventListener("click", function() {
+    var cur = getSelectedYearObj();
+    cur.yearlyLocked = !cur.yearlyLocked;
+    updateSingleFieldLockUI(yInp, yLock, (Number(cur.yearly) || 0) > 0, cur.yearlyLocked);
+    saveState();
+    if (!cur.yearlyLocked) yInp.focus();
   });
 
   for (var mIdx = 0; mIdx < 12; mIdx++) {
     (function(idx) {
       var mInp = document.getElementById("minp_" + idx);
-      var mBox = document.getElementById("mbox_" + idx);
+      var mLock = document.getElementById("mlock_" + idx);
+
       mInp.addEventListener("input", function() {
         var cur = getSelectedYearObj();
+        if (cur.locked[idx]) return;
         var v = parseEuro(this.value);
         cur.months[idx] = v;
-        mBox.className = "month-item" + (v > 0 ? " filled" : "");
         saveState();
         updateStatsAndChart();
       });
+
       mInp.addEventListener("blur", function() {
         var cur = getSelectedYearObj();
+        if (cur.locked[idx]) return;
         var v = parseEuro(this.value);
         cur.months[idx] = v;
         this.value = fmtInput(v);
-        mBox.className = "month-item" + (v > 0 ? " filled" : "");
+        cur.locked[idx] = v > 0;
+        updateMonthLockUI(idx);
         saveState();
         updateStatsAndChart();
+      });
+
+      mLock.addEventListener("click", function() {
+        var cur = getSelectedYearObj();
+        cur.locked[idx] = !cur.locked[idx];
+        updateMonthLockUI(idx);
+        saveState();
+        if (!cur.locked[idx]) {
+          mInp.focus();
+        }
       });
     })(mIdx);
   }
 
   var sAmt = document.getElementById("singleAmount");
+  var sAmtLock = document.getElementById("singleAmountLock");
   sAmt.addEventListener("input", function() {
     var cur = getSelectedYearObj();
+    if (cur.biggestLocked) return;
     cur.biggest = parseEuro(this.value);
     saveState();
     updateStatsAndChart();
   });
   sAmt.addEventListener("blur", function() {
     var cur = getSelectedYearObj();
-    cur.biggest = parseEuro(this.value);
-    this.value = fmtInput(cur.biggest);
+    if (cur.biggestLocked) return;
+    var v = parseEuro(this.value);
+    cur.biggest = v;
+    this.value = fmtInput(v);
+    cur.biggestLocked = v > 0;
+    updateSingleFieldLockUI(sAmt, sAmtLock, v > 0, cur.biggestLocked);
     saveState();
     updateStatsAndChart();
   });
+  sAmtLock.addEventListener("click", function() {
+    var cur = getSelectedYearObj();
+    cur.biggestLocked = !cur.biggestLocked;
+    updateSingleFieldLockUI(sAmt, sAmtLock, (Number(cur.biggest) || 0) > 0, cur.biggestLocked);
+    saveState();
+    if (!cur.biggestLocked) sAmt.focus();
+  });
 
   var sLoc = document.getElementById("singleLocation");
+  var sLocLock = document.getElementById("singleLocationLock");
   sLoc.addEventListener("input", function() {
     var cur = getSelectedYearObj();
+    if (cur.locationLocked) return;
     cur.location = this.value;
     saveState();
     updateStatsAndChart();
   });
+  sLoc.addEventListener("blur", function() {
+    var cur = getSelectedYearObj();
+    if (cur.locationLocked) return;
+    var trimmed = this.value.trim();
+    cur.location = trimmed;
+    this.value = trimmed;
+    cur.locationLocked = trimmed.length > 0;
+    updateSingleFieldLockUI(sLoc, sLocLock, trimmed.length > 0, cur.locationLocked);
+    saveState();
+    updateStatsAndChart();
+  });
+  sLocLock.addEventListener("click", function() {
+    var cur = getSelectedYearObj();
+    cur.locationLocked = !cur.locationLocked;
+    updateSingleFieldLockUI(sLoc, sLocLock, String(cur.location || "").trim().length > 0, cur.locationLocked);
+    saveState();
+    if (!cur.locationLocked) sLoc.focus();
+  });
 
   document.getElementById("yearSelect").addEventListener("change", function() {
     appState.selected = parseInt(this.value, 10);
+    saveState();
+    syncInputsWithSelectedYear();
+  });
+
+  document.getElementById("btnRemoveYear").addEventListener("click", function() {
+    if (appState.years.length <= 1) return;
+    var cur = getSelectedYearObj();
+    var ok = window.confirm("Möchtest du das Jahr " + cur.year + " wirklich vollständig entfernen?");
+    if (!ok) return;
+
+    var remaining = [];
+    for (var i = 0; i < appState.years.length; i++) {
+      if (appState.years[i].year !== cur.year) {
+        remaining.push(appState.years[i]);
+      }
+    }
+    remaining.sort(function(a, b) { return a.year - b.year; });
+    appState.years = remaining;
+    appState.selected = remaining[remaining.length - 1].year;
     saveState();
     syncInputsWithSelectedYear();
   });
@@ -897,29 +1233,24 @@
     syncInputsWithSelectedYear();
   });
 
-  document.getElementById("btnToggleCsv").addEventListener("click", function() {
-    var box = document.getElementById("csvBox");
-    if (box.className === "hidden") {
-      box.className = "";
-      document.getElementById("csvText").value = generateCsv();
-    } else {
-      box.className = "hidden";
-    }
+  document.getElementById("btnExportCsv").addEventListener("click", function() {
+    downloadCsvFile();
   });
 
-  document.getElementById("btnCopyCsv").addEventListener("click", function() {
-    var ta = document.getElementById("csvText");
-    ta.select();
-    try {
-      document.execCommand("copy");
-      alert("CSV-Daten kopiert!");
-    } catch (e) {
-      alert("Bitte den Text markieren und kopieren.");
-    }
-  });
-
+  var fileInput = document.getElementById("csvFileInput");
   document.getElementById("btnImportCsv").addEventListener("click", function() {
-    applyCsvImport(document.getElementById("csvText").value);
+    fileInput.value = "";
+    fileInput.click();
+  });
+
+  fileInput.addEventListener("change", function(e) {
+    var file = e.target.files && e.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function(evt) {
+      applyCsvImport(evt.target.result);
+    };
+    reader.readAsText(file, "UTF-8");
   });
 
   loadState();
