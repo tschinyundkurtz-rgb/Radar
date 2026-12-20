@@ -31,7 +31,7 @@
 
   .card {
     background: #ffffff;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #cbd5e1;
     border-radius: 16px;
     padding: 14px;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
@@ -46,12 +46,12 @@
 
   .muted-sm {
     font-size: 12px;
-    color: #64748b;
+    color: #475569;
   }
 
   .badge-pill {
     display: inline-block;
-    background: #f1f5f9;
+    background: #e2e8f0;
     color: #0f172a;
     font-size: 11px;
     font-weight: 700;
@@ -78,10 +78,9 @@
     margin-top: 2px;
   }
 
-  /* Allzeit-Rekordfund Banner */
   .record-banner {
     background: #eff6ff;
-    border: 1px solid #bfdbfe;
+    border: 1px solid #93c5fd;
     border-radius: 14px;
     padding: 12px;
     margin-top: 12px;
@@ -120,7 +119,7 @@
 
   .record-sub {
     font-size: 12px;
-    color: #334155;
+    color: #1e293b;
     margin-top: 2px;
   }
 
@@ -147,7 +146,6 @@
     margin-top: 3px;
   }
 
-  /* 2-Spalten Kacheln */
   .two-cols {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -157,25 +155,24 @@
 
   .sub-tile {
     background: #f8fafc;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #cbd5e1;
     border-radius: 12px;
     padding: 10px 12px;
   }
 
   .sub-tile.blue {
     background: #eff6ff;
-    border-color: #93c5fd;
+    border-color: #60a5fa;
   }
 
   .sub-tile-title {
     font-size: 11.5px;
-    font-weight: 600;
+    font-weight: 700;
     color: #475569;
   }
 
   .sub-tile.blue .sub-tile-title {
     color: #1d4ed8;
-    font-weight: 700;
   }
 
   .sub-tile-val {
@@ -185,7 +182,6 @@
     margin-top: 4px;
   }
 
-  /* Auswahlleiste */
   .controls-grid {
     display: flex;
     flex-direction: column;
@@ -198,15 +194,15 @@
     align-items: center;
   }
 
-  select, input[type="text"], button {
-    font-size: 15px;
+  select, input, button, textarea {
+    font-size: 16px;
   }
 
   select {
     flex: 1;
-    height: 42px;
+    height: 44px;
     padding: 0 10px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 10px;
     background: #ffffff;
     color: #0f172a;
@@ -214,9 +210,9 @@
   }
 
   .btn {
-    height: 42px;
+    height: 44px;
     padding: 0 12px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 10px;
     background: #ffffff;
     color: #0f172a;
@@ -240,7 +236,7 @@
   }
 
   .section-head h3 {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 800;
     color: #0f172a;
   }
@@ -248,18 +244,18 @@
   .field-label {
     display: block;
     font-size: 12px;
-    font-weight: 600;
-    color: #475569;
+    font-weight: 700;
+    color: #334155;
     margin-bottom: 5px;
   }
 
   .input-box {
     width: 100%;
-    height: 42px;
+    height: 44px;
     padding: 0 12px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 10px;
-    background: #f1f5f9;
+    background: #f8fafc;
     color: #0f172a;
     font-weight: 700;
   }
@@ -277,29 +273,29 @@
 
   .month-item {
     background: #f8fafc;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #cbd5e1;
     border-radius: 10px;
     padding: 8px;
   }
 
   .month-item.filled {
     background: #f0fdf4;
-    border-color: #86efac;
+    border-color: #4ade80;
   }
 
   .month-item label {
     display: block;
-    font-size: 11.5px;
+    font-size: 12px;
     font-weight: 700;
-    color: #475569;
+    color: #334155;
     margin-bottom: 4px;
   }
 
   .month-item input {
     width: 100%;
-    height: 36px;
+    height: 40px;
     padding: 0 8px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 8px;
     background: #ffffff;
     font-weight: 700;
@@ -308,11 +304,10 @@
 
   .record-inputs {
     display: grid;
-    grid-template-columns: 110px 1fr;
+    grid-template-columns: 115px 1fr;
     gap: 8px;
   }
 
-  /* Balkendiagramm */
   .bar-row {
     margin-top: 10px;
   }
@@ -344,10 +339,10 @@
     height: 110px;
     margin-top: 8px;
     padding: 8px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #94a3b8;
     border-radius: 10px;
     font-family: monospace;
-    font-size: 11px;
+    font-size: 12px;
     background: #f8fafc;
   }
 
@@ -360,7 +355,6 @@
 
 <div class="app">
 
-  <!-- Obere Statistik-Karte -->
   <div class="card">
     <div class="top-row">
       <div>
@@ -376,7 +370,6 @@
       </div>
     </div>
 
-    <!-- Allzeit-Rekordfund Banner -->
     <div class="record-banner">
       <div class="record-banner-left">
         <div class="trophy-box">🏆</div>
@@ -391,7 +384,6 @@
       </div>
     </div>
 
-    <!-- 2-Spalten-Leiste: Größter Fund des Jahres links + Blaues Feld Bestes Gesamtjahr rechts -->
     <div class="two-cols">
       <div class="sub-tile">
         <div class="sub-tile-title" id="yearBestTitle">Größter Fund 2023</div>
@@ -404,12 +396,16 @@
     </div>
   </div>
 
-  <!-- Jahresauswahl & Modus -->
   <div class="card controls-grid">
     <div>
       <label class="field-label" for="yearSelect">Jahr auswählen</label>
       <div class="control-row">
-        <select id="yearSelect"></select>
+        <select id="yearSelect">
+          <option value="2023">2023 (Jahr) – 0,00 €</option>
+          <option value="2024">2024 (Jahr) – 0,00 €</option>
+          <option value="2025">2025 (Jahr) – 0,00 €</option>
+          <option value="2026">2026 (Monate) – 0,00 €</option>
+        </select>
         <button type="button" class="btn" id="btnAddYear">+ Jahr 2027 hinzufügen</button>
       </div>
     </div>
@@ -427,8 +423,7 @@
       </div>
     </div>
 
-    <!-- Aufklappbarer CSV Bereich -->
-    <div id="csvBox" class="hidden" style="border-top:1px solid #e2e8f0; padding-top:10px;">
+    <div id="csvBox" class="hidden" style="border-top:1px solid #cbd5e1; padding-top:10px;">
       <div class="muted-sm">CSV-Text kopieren zum Sichern oder einfügen und auf „Importieren“ tippen:</div>
       <textarea id="csvText" class="csv-area"></textarea>
       <div class="control-row" style="margin-top:8px;">
@@ -438,16 +433,35 @@
     </div>
   </div>
 
-  <!-- Eingabekarte für Beträge -->
   <div class="card">
     <div class="section-head">
       <h3 id="entryTitle">Jahreseingabe für 2023</h3>
       <span class="muted-sm" id="entryHint">Gesamtbetrag für das Jahr erfassen</span>
     </div>
-    <div id="entryBody"></div>
+
+    <div id="yearlyBlock">
+      <label class="field-label" for="yearlyAmountInput" id="yearlyAmountLabel">Jahresbetrag 2023 (€)</label>
+      <input type="text" id="yearlyAmountInput" class="input-box" inputmode="decimal" placeholder="0,00">
+    </div>
+
+    <div id="monthlyBlock" class="hidden">
+      <div class="months-grid">
+        <div class="month-item" id="mbox_0"><label for="minp_0">Januar</label><input type="text" id="minp_0" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_1"><label for="minp_1">Februar</label><input type="text" id="minp_1" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_2"><label for="minp_2">März</label><input type="text" id="minp_2" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_3"><label for="minp_3">April</label><input type="text" id="minp_3" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_4"><label for="minp_4">Mai</label><input type="text" id="minp_4" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_5"><label for="minp_5">Juni</label><input type="text" id="minp_5" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_6"><label for="minp_6">Juli</label><input type="text" id="minp_6" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_7"><label for="minp_7">August</label><input type="text" id="minp_7" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_8"><label for="minp_8">September</label><input type="text" id="minp_8" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_9"><label for="minp_9">Oktober</label><input type="text" id="minp_9" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_10"><label for="minp_10">November</label><input type="text" id="minp_10" inputmode="decimal" placeholder="0,00"></div>
+        <div class="month-item" id="mbox_11"><label for="minp_11">Dezember</label><input type="text" id="minp_11" inputmode="decimal" placeholder="0,00"></div>
+      </div>
+    </div>
   </div>
 
-  <!-- Größter Einzelfund des gewählten Jahres (ohne Monat) -->
   <div class="card">
     <div class="section-head">
       <h3 id="singleTitle">Größter Einzelfund 2023</h3>
@@ -465,7 +479,6 @@
     </div>
   </div>
 
-  <!-- Mehrjahres-Vergleich -->
   <div class="card">
     <div class="section-head">
       <h3>Mehrjahres-Vergleich</h3>
@@ -483,7 +496,7 @@
     "September", "Oktober", "November", "Dezember"
   ];
 
-  var STORE_KEY = "fundgeld_app_data_v1";
+  var STORE_KEY = "fundgeld_tracker_2dec_v1";
 
   function createYear(yr) {
     return {
@@ -508,7 +521,7 @@
 
   function loadState() {
     try {
-      var saved = localStorage.getItem(STORE_KEY);
+      var saved = window.localStorage.getItem(STORE_KEY);
       if (saved) {
         var parsed = JSON.parse(saved);
         if (parsed && parsed.years && parsed.years.length > 0) {
@@ -520,7 +533,7 @@
 
   function saveState() {
     try {
-      localStorage.setItem(STORE_KEY, JSON.stringify(appState));
+      window.localStorage.setItem(STORE_KEY, JSON.stringify(appState));
     } catch (e) {}
   }
 
@@ -602,7 +615,6 @@
 
     document.getElementById("grandTotal").textContent = fmtEuro(grand);
 
-    // Rang berechnen
     totalsList.sort(function(a, b) { return b.sum - a.sum; });
     var rank = 1;
     for (var r = 0; r < totalsList.length; r++) {
@@ -616,7 +628,6 @@
       "Jahressumme " + cur.year + " · Rang " + rank + "/" + appState.years.length;
     document.getElementById("selectedYearSum").textContent = fmtEuro(curSum);
 
-    // Allzeit-Rekordfund
     document.getElementById("allTimeAmount").textContent = fmtEuro(bestSingle.amount);
     if (bestSingle.amount > 0 && bestSingle.year) {
       document.getElementById("allTimeYearChip").textContent = "Jahr " + bestSingle.year;
@@ -628,14 +639,12 @@
       document.getElementById("allTimeSub").textContent = "Noch kein Einzelfund eingetragen";
     }
 
-    // Größter Fund des gewählten Jahres
     document.getElementById("yearBestTitle").textContent = "Größter Fund " + cur.year;
     var curBig = Number(cur.biggest) || 0;
     var curLoc = (cur.location || "").trim();
     document.getElementById("yearBestVal").textContent =
       fmtEuro(curBig) + (curLoc ? " · " + curLoc : "");
 
-    // Blaues Feld: Bestes Gesamtjahr
     if (bestYear.sum > 0 && bestYear.year) {
       document.getElementById("bestYearVal").textContent =
         bestYear.year + " (" + fmtEuro(bestYear.sum) + ")";
@@ -643,7 +652,6 @@
       document.getElementById("bestYearVal").textContent = "– (0,00 €)";
     }
 
-    // Dropdown-Texte aktualisieren
     var sel = document.getElementById("yearSelect");
     for (var o = 0; o < sel.options.length; o++) {
       var optYear = parseInt(sel.options[o].value, 10);
@@ -655,7 +663,6 @@
       }
     }
 
-    // Mehrjahres-Vergleich zeichnen
     var chart = document.getElementById("chartBody");
     chart.innerHTML = "";
     var maxSum = bestYear.sum > 0 ? bestYear.sum : 1;
@@ -689,15 +696,13 @@
       chart.appendChild(row);
     }
 
-    // CSV-Feld synchron halten
     document.getElementById("csvText").value = generateCsv();
   }
 
-  function renderControlsAndInputs() {
+  function syncInputsWithSelectedYear() {
     appState.years.sort(function(a, b) { return a.year - b.year; });
     var cur = getSelectedYearObj();
 
-    // Jahres-Dropdown befüllen
     var sel = document.getElementById("yearSelect");
     sel.innerHTML = "";
     for (var i = 0; i < appState.years.length; i++) {
@@ -715,108 +720,33 @@
     document.getElementById("modeLabel").textContent = "Eingabeart für " + cur.year;
     document.getElementById("modeSelect").value = cur.mode;
 
-    // Betrags-Eingabefelder
-    var body = document.getElementById("entryBody");
-    body.innerHTML = "";
+    var yBlock = document.getElementById("yearlyBlock");
+    var mBlock = document.getElementById("monthlyBlock");
 
     if (cur.mode === "yearly") {
       document.getElementById("entryTitle").textContent = "Jahreseingabe für " + cur.year;
       document.getElementById("entryHint").textContent = "Gesamtbetrag für das Jahr erfassen";
-
-      var lbl = document.createElement("label");
-      lbl.className = "field-label";
-      lbl.textContent = "Jahresbetrag " + cur.year + " (€)";
-
-      var inp = document.createElement("input");
-      inp.type = "text";
-      inp.className = "input-box";
-      inp.setAttribute("inputmode", "decimal");
-      inp.placeholder = "0,00";
-      inp.value = fmtInput(cur.yearly);
-
-      inp.oninput = function() {
-        cur.yearly = parseEuro(inp.value);
-        saveState();
-        updateStatsAndChart();
-      };
-      inp.onblur = function() {
-        cur.yearly = parseEuro(inp.value);
-        inp.value = fmtInput(cur.yearly);
-        saveState();
-        updateStatsAndChart();
-      };
-
-      body.appendChild(lbl);
-      body.appendChild(inp);
+      document.getElementById("yearlyAmountLabel").textContent = "Jahresbetrag " + cur.year + " (€)";
+      document.getElementById("yearlyAmountInput").value = fmtInput(cur.yearly);
+      yBlock.className = "";
+      mBlock.className = "hidden";
     } else {
       document.getElementById("entryTitle").textContent = "Monatseingabe für " + cur.year;
       document.getElementById("entryHint").textContent = "Beträge pro Monat in €";
-
-      var grid = document.createElement("div");
-      grid.className = "months-grid";
-
       for (var m = 0; m < 12; m++) {
-        (function(idx) {
-          var box = document.createElement("div");
-          var val = Number(cur.months[idx]) || 0;
-          box.className = "month-item" + (val > 0 ? " filled" : "");
-
-          var mLbl = document.createElement("label");
-          mLbl.textContent = MONTHS[idx];
-
-          var mInp = document.createElement("input");
-          mInp.type = "text";
-          mInp.setAttribute("inputmode", "decimal");
-          mInp.placeholder = "0,00";
-          mInp.value = fmtInput(val);
-
-          mInp.oninput = function() {
-            var v = parseEuro(mInp.value);
-            cur.months[idx] = v;
-            box.className = "month-item" + (v > 0 ? " filled" : "");
-            saveState();
-            updateStatsAndChart();
-          };
-          mInp.onblur = function() {
-            var v = parseEuro(mInp.value);
-            cur.months[idx] = v;
-            mInp.value = fmtInput(v);
-            box.className = "month-item" + (v > 0 ? " filled" : "");
-            saveState();
-            updateStatsAndChart();
-          };
-
-          box.appendChild(mLbl);
-          box.appendChild(mInp);
-          grid.appendChild(box);
-        })(m);
+        var val = Number(cur.months[m]) || 0;
+        var inp = document.getElementById("minp_" + m);
+        var box = document.getElementById("mbox_" + m);
+        inp.value = fmtInput(val);
+        box.className = "month-item" + (val > 0 ? " filled" : "");
       }
-      body.appendChild(grid);
+      yBlock.className = "hidden";
+      mBlock.className = "";
     }
 
-    // Größter Einzelfund
     document.getElementById("singleTitle").textContent = "Größter Einzelfund " + cur.year;
-    var sAmt = document.getElementById("singleAmount");
-    var sLoc = document.getElementById("singleLocation");
-    sAmt.value = fmtInput(cur.biggest);
-    sLoc.value = cur.location || "";
-
-    sAmt.oninput = function() {
-      cur.biggest = parseEuro(sAmt.value);
-      saveState();
-      updateStatsAndChart();
-    };
-    sAmt.onblur = function() {
-      cur.biggest = parseEuro(sAmt.value);
-      sAmt.value = fmtInput(cur.biggest);
-      saveState();
-      updateStatsAndChart();
-    };
-    sLoc.oninput = function() {
-      cur.location = sLoc.value;
-      saveState();
-      updateStatsAndChart();
-    };
+    document.getElementById("singleAmount").value = fmtInput(cur.biggest);
+    document.getElementById("singleLocation").value = cur.location || "";
 
     updateStatsAndChart();
   }
@@ -878,37 +808,98 @@
       appState.years = imported;
       appState.selected = imported[0].year;
       saveState();
-      renderControlsAndInputs();
+      syncInputsWithSelectedYear();
       alert(imported.length + " Jahre erfolgreich importiert!");
     } else {
       alert("Keine gültigen CSV-Daten erkannt.");
     }
   }
 
-  // Event-Listener für Steuerung
-  document.getElementById("yearSelect").onchange = function() {
+  var yInp = document.getElementById("yearlyAmountInput");
+  yInp.addEventListener("input", function() {
+    var cur = getSelectedYearObj();
+    cur.yearly = parseEuro(this.value);
+    saveState();
+    updateStatsAndChart();
+  });
+  yInp.addEventListener("blur", function() {
+    var cur = getSelectedYearObj();
+    cur.yearly = parseEuro(this.value);
+    this.value = fmtInput(cur.yearly);
+    saveState();
+    updateStatsAndChart();
+  });
+
+  for (var mIdx = 0; mIdx < 12; mIdx++) {
+    (function(idx) {
+      var mInp = document.getElementById("minp_" + idx);
+      var mBox = document.getElementById("mbox_" + idx);
+      mInp.addEventListener("input", function() {
+        var cur = getSelectedYearObj();
+        var v = parseEuro(this.value);
+        cur.months[idx] = v;
+        mBox.className = "month-item" + (v > 0 ? " filled" : "");
+        saveState();
+        updateStatsAndChart();
+      });
+      mInp.addEventListener("blur", function() {
+        var cur = getSelectedYearObj();
+        var v = parseEuro(this.value);
+        cur.months[idx] = v;
+        this.value = fmtInput(v);
+        mBox.className = "month-item" + (v > 0 ? " filled" : "");
+        saveState();
+        updateStatsAndChart();
+      });
+    })(mIdx);
+  }
+
+  var sAmt = document.getElementById("singleAmount");
+  sAmt.addEventListener("input", function() {
+    var cur = getSelectedYearObj();
+    cur.biggest = parseEuro(this.value);
+    saveState();
+    updateStatsAndChart();
+  });
+  sAmt.addEventListener("blur", function() {
+    var cur = getSelectedYearObj();
+    cur.biggest = parseEuro(this.value);
+    this.value = fmtInput(cur.biggest);
+    saveState();
+    updateStatsAndChart();
+  });
+
+  var sLoc = document.getElementById("singleLocation");
+  sLoc.addEventListener("input", function() {
+    var cur = getSelectedYearObj();
+    cur.location = this.value;
+    saveState();
+    updateStatsAndChart();
+  });
+
+  document.getElementById("yearSelect").addEventListener("change", function() {
     appState.selected = parseInt(this.value, 10);
     saveState();
-    renderControlsAndInputs();
-  };
+    syncInputsWithSelectedYear();
+  });
 
-  document.getElementById("btnAddYear").onclick = function() {
+  document.getElementById("btnAddYear").addEventListener("click", function() {
     appState.years.sort(function(a, b) { return a.year - b.year; });
     var nextY = appState.years[appState.years.length - 1].year + 1;
     appState.years.push(createYear(nextY));
     appState.selected = nextY;
     saveState();
-    renderControlsAndInputs();
-  };
+    syncInputsWithSelectedYear();
+  });
 
-  document.getElementById("modeSelect").onchange = function() {
+  document.getElementById("modeSelect").addEventListener("change", function() {
     var cur = getSelectedYearObj();
     cur.mode = this.value;
     saveState();
-    renderControlsAndInputs();
-  };
+    syncInputsWithSelectedYear();
+  });
 
-  document.getElementById("btnToggleCsv").onclick = function() {
+  document.getElementById("btnToggleCsv").addEventListener("click", function() {
     var box = document.getElementById("csvBox");
     if (box.className === "hidden") {
       box.className = "";
@@ -916,25 +907,25 @@
     } else {
       box.className = "hidden";
     }
-  };
+  });
 
-  document.getElementById("btnCopyCsv").onclick = function() {
+  document.getElementById("btnCopyCsv").addEventListener("click", function() {
     var ta = document.getElementById("csvText");
     ta.select();
     try {
       document.execCommand("copy");
-      alert("CSV-Daten in die Zwischenablage kopiert!");
+      alert("CSV-Daten kopiert!");
     } catch (e) {
-      alert("Bitte den Text im Feld markieren und kopieren.");
+      alert("Bitte den Text markieren und kopieren.");
     }
-  };
+  });
 
-  document.getElementById("btnImportCsv").onclick = function() {
+  document.getElementById("btnImportCsv").addEventListener("click", function() {
     applyCsvImport(document.getElementById("csvText").value);
-  };
+  });
 
   loadState();
-  renderControlsAndInputs();
+  syncInputsWithSelectedYear();
 </script>
 </body>
 </html>
