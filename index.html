@@ -406,7 +406,7 @@
           <option value="2025">2025 (Jahr) – 0,00 €</option>
           <option value="2026">2026 (Monate) – 0,00 €</option>
         </select>
-        <button type="button" class="btn" id="btnAddYear">+ Jahr 2027 hinzufügen</button>
+        <button type="button" class="btn" id="btnAddYear">+ Jahr 2027</button>
       </div>
     </div>
 
@@ -496,7 +496,7 @@
     "September", "Oktober", "November", "Dezember"
   ];
 
-  var STORE_KEY = "fundgeld_tracker_2dec_v1";
+  var STORE_KEY = "fundgeld_tracker_2dec_fixed";
 
   function createYear(yr) {
     return {
@@ -715,7 +715,7 @@
     }
 
     var nextYear = appState.years[appState.years.length - 1].year + 1;
-    document.getElementById("btnAddYear").textContent = "+ Jahr " + nextYear + " hinzufügen";
+    document.getElementById("btnAddYear").textContent = "+ Jahr " + nextYear + "";
 
     document.getElementById("modeLabel").textContent = "Eingabeart für " + cur.year;
     document.getElementById("modeSelect").value = cur.mode;
@@ -770,13 +770,11 @@
       ]);
       lines.push(row.join(";"));
     }
-    return lines.join("
-");
+    return lines.join("\n");
   }
 
   function applyCsvImport(raw) {
-    var lines = String(raw || "").split(/?
-/);
+    var lines = String(raw || "").split(/\r?\n/);
     var imported = [];
     for (var i = 1; i < lines.length; i++) {
       var line = lines[i].trim();
